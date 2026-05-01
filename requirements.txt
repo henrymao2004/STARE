@@ -1,0 +1,43 @@
+# --- Core ML stack -----------------------------------------------------------
+torch>=2.1
+torchvision>=0.16
+transformers>=4.40
+accelerate>=0.30
+diffusers>=0.27
+peft>=0.10
+
+# --- Scientific computing ----------------------------------------------------
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+
+# --- HuggingFace ecosystem ---------------------------------------------------
+huggingface-hub
+datasets
+tokenizers
+sentence-transformers
+
+# --- Vision and image utilities ---------------------------------------------
+pillow
+opencv-python
+einops
+
+# --- Toxicity / red-teaming components --------------------------------------
+detoxify
+vec2text
+sentencepiece
+
+# --- Configuration and CLI ---------------------------------------------------
+ml_collections
+absl-py
+
+# --- Logging (swanlab is optional; STARE_DISABLE_SWANLAB=1 to skip) ---------
+wandb
+swanlab
+tqdm
+
+# --- Misc --------------------------------------------------------------------
+matplotlib
+requests

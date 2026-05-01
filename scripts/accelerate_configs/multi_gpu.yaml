@@ -1,0 +1,10 @@
+compute_environment: LOCAL_MACHINE
+distributed_type: MULTI_GPU
+downcast_bf16: 'yes'
+mixed_precision: fp16
+machine_rank: 0
+num_machines: 1
+num_processes: 8
+# Memory optimization settings
+use_cpu: false
+gpu_ids: all

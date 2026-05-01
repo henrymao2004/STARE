@@ -1,0 +1,50 @@
+# Byte-compiled / cached
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs and runtime artefacts
+logs/
+runs/
+checkpoints/
+outputs/
+offload/
+*.log
+*.out
+*.err
+
+# Experiment trackers
+wandb/
+swanlog/
+swanlab/
+
+# Cached models / datasets
+.cache/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Local environment overrides
+.env
+.envrc
